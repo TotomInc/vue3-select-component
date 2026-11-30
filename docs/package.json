@@ -13,10 +13,10 @@
   "dependencies": {
     "@comark/nuxt": "0.9.2",
     "@vercel/analytics": "2.0.1",
-    "@vueuse/core": "15.0.0",
+    "@vueuse/core": "15.1.0",
     "better-sqlite3": "13.2.0",
-    "docus": "5.15.0",
-    "nuxt": "4.6.4",
+    "docus": "5.15.1",
+    "nuxt": "4.7.0",
     "vue3-select-component": "workspace:*"
   },
   "devDependencies": {

@@ -11,7 +11,7 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "@comark/nuxt": "0.10.0",
+    "@comark/nuxt": "0.10.1",
     "@vercel/analytics": "2.0.1",
     "@vueuse/core": "15.1.0",
     "better-sqlite3": "13.2.0",
